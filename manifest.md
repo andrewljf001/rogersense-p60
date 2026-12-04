@@ -8,7 +8,6 @@ Package version: v1.0.0
 | [docs/quick-start.md](docs/quick-start.md) | Included in the package |
 | [docs/windows-viewer.md](docs/windows-viewer.md) | English Windows viewer guide |
 | [docs/p60-v1.1.pdf](docs/p60-v1.1.pdf) | Specification V1.1, dated 21 October 2026 |
-
 | [ROS 2 driver and C++ SDK](sdk/ros2/lidar_driver_ros2_1.2.1.tar.gz) | Driver bundle 1.2.1 |
 | [Windows viewer installer](tools/windows/yiliphotonviewer/README.md) | YiliphotonViewer 1.1.7 |
 
