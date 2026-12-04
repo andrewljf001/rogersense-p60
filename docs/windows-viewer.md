@@ -20,7 +20,7 @@ Use YiliphotonViewer to see live P60 point clouds, record a capture, and replay 
 
 ## 2. Install the viewer and open a live stream
 
-1. Run the supplied `YiliphotonViewer_1.1.7_setup.exe`, choose an installation folder, and finish setup.
+1. Download and run [`YiliphotonViewer_1.1.7_setup.exe`](../tools/windows/yiliphotonviewer/README.md), choose an installation folder, and finish setup.
 2. Open YiliphotonViewer. Select **Sensor Stream** and choose the P60 correction profile.
 3. If the sensor uses a custom UDP port, open the advanced settings in **Sensor Configuration**, set **LIDAR Port** to the configured value, and click **OK**.
 4. Check that the 3D view shows a live point cloud. Use **Color Controls** to color points by intensity if needed.

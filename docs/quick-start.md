@@ -10,13 +10,13 @@ Connect your P60 and verify that it produces a live point cloud. You need the P6
 
 ## 2. Windows viewer
 
-1. Install and open YiliphotonViewer using the installer supplied with your unit.
+1. Install and open YiliphotonViewer using the [Windows installer](../tools/windows/yiliphotonviewer/README.md).
 2. Select **Sensor Stream** and choose **P60-Correction**. If your unit uses a custom UDP port, set **LIDAR Port** to match.
 3. Confirm that points appear and refresh in the 3D view. See the [Windows viewer guide](windows-viewer.md) for the Windows IPv4 setup, factory network example, and PCAP recording and replay.
 
 ## 3. Build and configure the ROS 2 driver
 
-Use the driver bundle supplied for your unit. The ROS 2 driver bundle version 1.2.1 documents P60 support on Ubuntu 22.04 with ROS 2 Humble. Its English instructions are in `lidar_driver_ros2/README_EN.md` inside the driver bundle.
+[Download the ROS 2 driver bundle](../sdk/ros2/lidar_driver_ros2_1.2.1.tar.gz) and confirm it matches your unit. The ROS 2 driver bundle version 1.2.1 documents P60 support on Ubuntu 22.04 with ROS 2 Humble. Its English instructions are in `lidar_driver_ros2/README_EN.md` inside the driver bundle.
 
 Install the dependencies and build the driver workspace as described in that README. In `lidar_driver/config/config.yaml`, set the live sensor input and model. Keep the other settings in the supplied configuration and confirm the UDP ports against your unit.
 
